@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://*.firebaseapp.com https://*.google.com; frame-src https://*.firebaseapp.com https://accounts.google.com https://content.googleapis.com https://apis.google.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Daily is a private, open source habit and focus tracker with streaks, a focus timer, weekly reviews, analytics and optional real-time sync across your devices.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f6f6f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Daily: habit and focus tracker">
+<meta property="og:description" content="Streaks, a focus timer, weekly reviews and analytics. Private, open source, and in sync across your devices.">
+<title>Daily habits</title>
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<script src="boot.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8 5.7-5.8"/></symbol>
+<symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2 4 2 4H5"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 20v-7M12 20V6M17 20v-10"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.4 2.4M15.3 15.3l2.4 2.4M17.7 6.3l-2.4 2.4M8.7 15.3l-2.4 2.4"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 .5 1.5 1 2 2 2 0-3-1-5 1-8z"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-bat" viewBox="0 0 24 24"><rect x="3" y="8" width="16" height="9" rx="2"/><path d="M21 11v3M7 11v3"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+<symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.6-7.95A6 6 0 0 1 18 9.6 4.2 4.2 0 0 1 17.5 18z"/></symbol>
+<symbol id="i-cup" viewBox="0 0 24 24"><path d="M5 8h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M4 21h14"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+</defs></svg>
+
+<header class="nav"><div class="wrap navin">
+  <div class="brand"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M4 21h14"/></svg>Daily</div>
+  <nav class="tabs" id="tabs" aria-label="Pages"></nav>
+  <div class="navr"><span class="pill" id="navStreak">0 day streak</span><button class="ib st-off" id="syncBtn" aria-label="Sync status" hidden><svg class="i" aria-hidden="true"><use href="#i-cloud"/></svg></button><button class="ib" id="helpBtn" aria-label="Help and shortcuts"><svg class="i" aria-hidden="true"><use href="#i-help"/></svg></button></div>
+</div></header>
+
+<main class="wrap" id="main" tabindex="-1">
+<div class="warn" id="warn" hidden>Browser storage is blocked, so progress can’t be saved on this device.</div>
+<div class="warn" id="err" hidden><span>Something went wrong. Your data is safe in this browser. Reload the page, and download a backup from Settings if it continues.</span><button id="reload">Reload</button></div>
+<noscript><div class="warn">This app needs JavaScript.</div></noscript>
+<div class="ph"><h1 id="greet">Hello</h1><p class="meta" id="sub"></p></div>
+
+<section id="vToday" aria-label="Today">
+  <div class="card hero span">
+    <div class="hl">
+      <svg class="cup" viewBox="0 0 150 150" role="img" aria-label="A cup that fills as you finish habits"><defs><clipPath id="cc"><path d="M22 28H108V78C108 104 90 118 65 118C40 118 22 104 22 78Z"/></clipPath></defs><g transform="translate(10 18)"><g clip-path="url(#cc)"><rect id="liq" x="0" y="34" width="150" height="100" style="transform:translateY(84px)"/></g><path d="M22 28H108V78C108 104 90 118 65 118C40 118 22 104 22 78Z"/><path d="M108 44h8a14 14 0 0 1 0 34h-8"/><path d="M8 126H122"/><g id="steam"><path d="M45 18c-6-6 6-10 0-18"/><path d="M65 18c-6-6 6-10 0-18"/><path d="M85 18c-6-6 6-10 0-18"/></g></g></svg>
+      <div><div class="big" id="streak">0</div><p class="meta" style="margin-top:6px">Day streak</p><p class="meta" id="count"></p></div>
+    </div>
+    <div class="hm"><p class="msg" id="msg" aria-live="polite"></p><button class="pri" id="cta" hidden></button></div>
+    <div class="week" id="week"></div>
+  </div>
+
+  <div class="tiles span" id="glance"></div>
+
+  <div class="card">
+    <div class="chead"><div class="ht"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span><h2 id="dayTitle"></h2></div><button class="ghost" id="restBtn"></button></div>
+    <div id="list"></div>
+    <div class="sect">
+      <h3>One-off tasks</h3>
+      <div id="todos"></div>
+      <div class="addrow"><input type="text" id="todoIn" placeholder="Add a task for this day" aria-label="New one-off task" maxlength="120"><button id="todoAdd">Add</button></div>
+    </div>
+  </div>
+
+  <div class="card timer">
+    <div class="chead" style="margin:0"><div class="ht"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-timer"/></svg></span><h2>Focus timer</h2></div><span class="meta" id="tTot"></span></div>
+    <div class="time" id="time" role="timer">30:00</div>
+    <div class="tbar" aria-hidden="true"><i id="tfill"></i></div>
+    <p class="meta" id="tLabel"></p>
+    <div class="chips" id="chips"></div>
+    <div class="row"><button class="pri" id="tStart">Start</button><button id="tReset">Reset</button><button id="tDone" hidden></button></div>
+  </div>
+
+  <div class="card">
+    <h2 data-i="pen">Daily log</h2>
+    <div class="logg">
+      <div><p class="meta">Energy, from 1 (low) to 5 (high)</p><div class="en" id="energy"></div></div>
+      <textarea id="note" aria-label="Daily note" placeholder="One line: what went well, or what got in the way?" maxlength="1000"></textarea>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 data-i="flag">Coming up</h2>
+    <div id="up"></div>
+  </div>
+</section>
+
+<section id="vProg" hidden aria-label="Progress">
+  <div class="tool span"><div class="seg" id="range" role="group" aria-label="Time range"></div><div class="row"><button id="csvBtn">Export CSV</button><button id="prBtn">Print report</button></div></div>
+  <div class="tiles span" id="kpis"></div>
+  <div class="card s8"><h2 data-i="grid">Activity, last 16 weeks</h2>
+    <div role="img" aria-label="Heatmap of daily completion over the last 16 weeks"><div class="heat hmon" id="hmon"></div><div class="heat hgrid" id="hgrid"></div></div>
+    <div class="legend"><span class="meta">Less</span><i class="hx" style="--p:0"></i><i class="hx" style="--p:.25"></i><i class="hx" style="--p:.5"></i><i class="hx" style="--p:.75"></i><i class="hx" style="--p:1"></i><span class="meta">More</span></div>
+  </div>
+  <div class="card s4 grow"><h2 data-i="spark">Insights</h2><ul class="ins" id="ins"></ul></div>
+  <div class="card calc s5">
+    <div class="chead"><button id="prev" aria-label="Previous month">‹</button><div class="ht"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg></span><h2 id="monthTitle"></h2></div><button id="next" aria-label="Next month">›</button></div>
+    <div class="cal" id="dows"></div><div class="cal" id="cells"></div>
+    <p class="meta" style="margin-top:16px">Shade shows how much you finished, a dot means the streak was kept, and dashed means a rest day. Tap a day to edit it.</p>
+  </div>
+  <div class="stack s7">
+    <div class="card grow"><h2 data-i="chart">Weekly completion, last 12 weeks</h2><div class="bars" id="wbars"></div></div>
+    <div class="card grow"><h2 data-i="target">Completion by weekday, last 90 days</h2><div class="bars" id="dbars"></div></div>
+  </div>
+  <div class="card grow s6"><h2 data-i="zap">Focus minutes, last 14 days</h2><div class="bars" id="fbars"></div></div>
+  <div class="card grow s6"><h2 data-i="bat">Energy, last 14 days</h2><div class="bars" id="ebars"></div></div>
+  <div class="card span"><h2 data-i="check">Habit breakdown</h2><div id="htab"></div></div>
+  <div class="card span">
+    <div class="chead"><div class="ht"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-pen"/></svg></span><h2>Weekly review</h2></div><span class="meta" id="wkOf"></span></div>
+    <div class="rv"><div class="stats" id="wkStats"></div><div><label class="lab" for="review">What will you adjust next week?</label><textarea id="review" placeholder="One small change is enough." maxlength="1000"></textarea><div id="past"></div></div></div>
+  </div>
+</section>
+
+<section id="vSet" hidden aria-label="Settings">
+  <div class="card">
+    <h2 data-i="user">Profile</h2>
+    <label class="lab" for="uname">Your name</label><input type="text" id="uname" maxlength="40" autocomplete="given-name">
+    <label class="lab" for="anchor">Daily cue</label><input type="text" id="anchor" maxlength="80" placeholder="For example: after my morning coffee">
+    <p class="meta" style="margin-top:10px">A cue is the moment that kicks off your day, like sitting down at your desk.</p>
+  </div>
+  <div class="card">
+    <h2 data-i="sliders">Preferences</h2>
+    <div class="prefs">
+      <label class="cl"><input type="checkbox" class="chk sm" id="pSound">Play a sound when a timer ends</label>
+      <label class="cl"><input type="checkbox" class="chk sm" id="pKeys">Enable keyboard shortcuts</label>
+      <label class="cl">Theme <select id="pTheme"><option value="">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+      <div class="row"><button id="pTest">Test sound</button><button id="pwaBtn" hidden>Install app</button></div>
+    </div>
+  </div>
+  <div class="card span">
+    <div class="chead"><div class="ht"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span><h2>Habits</h2></div><button class="pri" id="addH">Add habit</button></div>
+    <p class="meta" style="margin-bottom:16px">Core habits decide your streak. If a day has none, any finished habit keeps it.</p>
+    <div class="hg" id="hlist"></div>
+  </div>
+  <div class="card span">
+    <div class="chead"><div class="ht"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-flag"/></svg></span><h2>Key dates</h2></div><button id="addD">Add date</button></div>
+    <p class="meta">Exams, deadlines and other important dates show up under Coming up.</p>
+    <div id="dlist"></div>
+  </div>
+  <div class="card span" id="syncCard">
+    <h2 data-i="cloud">Account and sync</h2>
+    <div class="acct" id="acct" hidden><span class="av" id="av"></span><div><div id="acctName" style="font-weight:600"></div><div class="meta" id="acctMail"></div></div></div>
+    <p class="meta" id="syncInfo" style="margin-bottom:16px"></p>
+    <div class="row"><button class="pri" id="syncIn">Continue with Google</button><button id="syncNow">Sync now</button><button id="syncOut">Sign out</button><button id="syncOutClear">Sign out and clear this device</button><button id="acctDel" class="dng">Delete account</button></div>
+    <p class="meta" id="syncMsg" style="margin-top:12px"></p>
+  </div>
+  <div class="card span">
+    <h2 data-i="db">Your data</h2>
+    <p class="meta" id="dInfo" style="margin-bottom:16px"></p>
+    <textarea id="bk" aria-label="Backup data"></textarea>
+    <input type="file" id="bkFile" accept="application/json,.json" hidden>
+    <div class="row" style="margin-top:12px"><button id="bkDl">Download backup</button><button id="bkImp">Import file</button><button id="bkShow">Show backup text</button><button id="bkLoad">Load from text</button><button id="reset" class="dng">Reset everything</button></div>
+    <p class="meta" id="bkMsg" style="margin-top:12px"></p>
+  </div>
+</section>
+</main>
+
+<footer class="foot meta"><div class="wrap">Daily · Version 4.0 · Open source (MIT) · <a href="privacy.html">Privacy</a> · Press <kbd>?</kbd> for help</div></footer>
+
+<dialog id="help" aria-labelledby="hTitle"><div class="dlg">
+  <div class="chead" style="margin:0"><h2 id="hTitle">Help and shortcuts</h2><button id="hClose">Close</button></div>
+  <dl><dt><kbd>1</kbd>–<kbd>9</kbd></dt><dd>Toggle the matching habit on the selected day</dd><dt><kbd>T</kbd> <kbd>P</kbd> <kbd>S</kbd></dt><dd>Go to Today, Progress or Settings</dd><dt><kbd>?</kbd></dt><dd>Open this help</dd></dl>
+  <div><h3>How it works</h3><p class="meta" style="margin-top:6px">A day counts toward your streak when every core habit scheduled that day is done. If no habit is core, finishing any habit counts. Rest days pause the streak without breaking it. Focus sessions started from a habit are logged against it, and you can stop early to keep the minutes you did.</p></div>
+  <div><h3>Privacy</h3><p class="meta" style="margin-top:6px">Your data is stored on this device. If you sign in, it is also stored in this app’s cloud database under your own account, and only you can read it. There are no ads or trackers. You can download a backup or delete your account from Settings at any time.</p></div>
+  <div><h3>Install</h3><p class="meta" style="margin-top:6px">On Android and desktop Chrome, use Install app in Settings. On iPhone, open the Share menu in Safari and choose Add to Home Screen.</p></div>
+</div></dialog>
+<dialog id="gate" aria-labelledby="gTitle"><div class="dlg">
+  <div class="ht"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-cup"/></svg></span><h2 id="gTitle">Welcome to Daily</h2></div>
+  <p class="meta">A private habit and focus tracker. Sign in to keep your habits and history in sync on every device, or start without an account and sign in later.</p>
+  <div class="btnrow"><button class="pri" id="gGoogle">Continue with Google</button><button id="gLocal">Use without an account</button></div>
+  <p class="meta">Your data is private to your account. Read the <a href="privacy.html">privacy notes</a>.</p>
+</div></dialog>
+<dialog id="welcome" aria-labelledby="wTitle"><div class="dlg">
+  <h2 id="wTitle">What should we call you?</h2>
+  <div><label class="lab" for="wName">Your name</label><input type="text" id="wName" maxlength="40" autocomplete="given-name"></div>
+  <div><p class="lab">Start with</p><div class="packs" id="packs"></div></div>
+  <div class="btnrow"><button class="pri" id="wGo">Get started</button></div>
+</div></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

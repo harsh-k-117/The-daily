@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Privacy notes · Daily</title>
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<script src="boot.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="page">
+  <p><a href="./">← Back to Daily</a></p>
+  <h1>Privacy notes</h1>
+  <p class="meta">These notes describe how the open source Daily app handles data. If someone else hosts this app for you, they operate the backend, so check with them for anything specific to their deployment.</p>
+
+  <h2>What stays on your device</h2>
+  <p>Your habits, daily logs, notes and preferences are saved in your browser's local storage. If you never sign in, nothing leaves your device.</p>
+
+  <h2>What happens if you sign in</h2>
+  <p>Signing in uses Google Sign-In through Firebase Authentication. The app receives your Google account ID, display name, email address and profile photo link from Firebase. It uses them to identify your account and to show your name in Settings.</p>
+  <p>Your habits, logs, notes, key dates and preferences are then stored in Cloud Firestore under your account ID, so they can appear on your other devices. Security rules allow only your own signed-in account to read or write that data.</p>
+
+  <h2>What the app does not do</h2>
+  <ul>
+    <li>No advertising and no analytics or tracking scripts.</li>
+    <li>No selling or sharing of your data with third parties by the app.</li>
+    <li>No access to your Google contacts, calendar, email or files.</li>
+  </ul>
+
+  <h2>Third parties</h2>
+  <p>Google provides sign-in and database hosting through Firebase, and the Geist font is loaded from Google Fonts. Their own privacy policies apply to the data they process.</p>
+
+  <h2>Your controls</h2>
+  <ul>
+    <li><strong>Download a backup</strong> or export a CSV from Settings at any time.</li>
+    <li><strong>Sign out and clear this device</strong> removes the local copy after your latest changes are synced.</li>
+    <li><strong>Delete account</strong> removes your cloud data and your sign-in account permanently. It cannot be undone.</li>
+  </ul>
+
+  <h2>Cookies and storage</h2>
+  <p>The app uses local storage and, through Firebase, browser storage to keep you signed in. It sets no advertising cookies.</p>
+
+  <h2>Questions</h2>
+  <p>Open an issue in the project repository, or contact the person who runs your copy of the app.</p>
+</main>
+</body>
+</html>
