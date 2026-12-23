@@ -4,11 +4,11 @@ Daily is an open source habit tracker with streaks, a focus timer, weekly review
 
 No framework, no build step, no ads and no trackers. It is plain HTML, CSS and JavaScript, and you can host the whole thing for free.
 
-``
+
 Pick your look
 
 ![Five looks: dark and light themes with colourful or single-colour accents](docs/screenshots/looks.png)
-``  
+
 
 ## Features
 
