@@ -2,16 +2,9 @@
 
 Thanks for helping! This is a small, dependency-free project: plain HTML, CSS and JavaScript, plus Firebase for the optional backend.
 
-## Set up
+## Live
 
-```bash
-git clone https://github.com/YOUR-USERNAME/daily-habits.git
-cd daily-habits
-npm test          # no install needed, only Node 18+
-npm run serve     # http://localhost:8080
-```
-
-Cloud sync is off by default. To work on it, follow [docs/DEPLOY.md](docs/DEPLOY.md) with your own Firebase project and put its values in `config.js` (do not commit real keys to a shared branch).
+https://github.com/harsh-k-117/The-daily.git
 
 ## Project layout
 
