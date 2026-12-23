@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.1.0 (2026-12-22)
+
+- New look inspired by Apple Watch and WHOOP: concentric rings for habits, focus and streak, a circular focus timer, ring-style calendar and gauge tiles.
+- Pitch black dark theme and a separate, warm "paper" light theme (not just an inverse of dark).
+- Choose Dark, Light or Auto, then an accent: a colourful set (Activity, Ocean, Sunset, Aurora, Berry, Forest) or shades of one colour. Offered on the sign-in screen and the welcome step, and in Settings. Stored per device.
+- New daily focus goal setting (synced). Firestore rules now allow the `focusGoal` field.
+- Fixed outdated text and a few spacing issues.
+
 ## 4.0.0
 
 - Multi-user: anyone can sign in with Google and gets a private data space. Cloud sync is optional.
