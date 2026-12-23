@@ -1,5 +1,5 @@
 /* Daily service worker: network first, with an offline fallback to the last good copy. */
-var CACHE = "daily-v4";
+var CACHE = "daily-v5";
 var SHELL = ["./", "index.html", "styles.css", "app.js", "boot.js", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "privacy.html"];
 
 self.addEventListener("install", function (e) {

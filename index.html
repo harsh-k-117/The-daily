@@ -6,10 +6,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Daily is a private, open source habit and focus tracker with streaks, a focus timer, weekly reviews, analytics and optional real-time sync across your devices.">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#f6f6f7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#000000">
 <meta property="og:title" content="Daily: habit and focus tracker">
 <meta property="og:description" content="Streaks, a focus timer, weekly reviews and analytics. Private, open source, and in sync across your devices.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://harsh-k-117.github.io/The-daily/">
+<meta property="og:image" content="https://harsh-k-117.github.io/The-daily/icons/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://harsh-k-117.github.io/The-daily/">
 <title>Daily habits</title>
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -57,12 +61,20 @@
 
 <section id="vToday" aria-label="Today">
   <div class="card hero span">
-    <div class="hl">
-      <svg class="cup" viewBox="0 0 150 150" role="img" aria-label="A cup that fills as you finish habits"><defs><clipPath id="cc"><path d="M22 28H108V78C108 104 90 118 65 118C40 118 22 104 22 78Z"/></clipPath></defs><g transform="translate(10 18)"><g clip-path="url(#cc)"><rect id="liq" x="0" y="34" width="150" height="100" style="transform:translateY(84px)"/></g><path d="M22 28H108V78C108 104 90 118 65 118C40 118 22 104 22 78Z"/><path d="M108 44h8a14 14 0 0 1 0 34h-8"/><path d="M8 126H122"/><g id="steam"><path d="M45 18c-6-6 6-10 0-18"/><path d="M65 18c-6-6 6-10 0-18"/><path d="M85 18c-6-6 6-10 0-18"/></g></g></svg>
-      <div><div class="big" id="streak">0</div><p class="meta" style="margin-top:6px">Day streak</p><p class="meta" id="count"></p></div>
+    <div class="rwrap">
+      <svg class="rings" viewBox="0 0 200 200" role="img" aria-label="Rings for habits, focus time and streak">
+        <circle class="rt t1" cx="100" cy="100" r="86"/><circle class="rp p1 z" id="r1" cx="100" cy="100" r="86" transform="rotate(-90 100 100)" stroke-dasharray="540.35" stroke-dashoffset="540.35"/>
+        <circle class="rt t2" cx="100" cy="100" r="64"/><circle class="rp p2 z" id="r2" cx="100" cy="100" r="64" transform="rotate(-90 100 100)" stroke-dasharray="402.12" stroke-dashoffset="402.12"/>
+        <circle class="rt t3" cx="100" cy="100" r="42"/><circle class="rp p3 z" id="r3" cx="100" cy="100" r="42" transform="rotate(-90 100 100)" stroke-dasharray="263.89" stroke-dashoffset="263.89"/>
+        <g class="rcup" transform="translate(82 77) scale(1.6)"><path d="M5 8h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M4 21h14"/></g>
+      </svg>
     </div>
-    <div class="hm"><p class="msg" id="msg" aria-live="polite"></p><button class="pri" id="cta" hidden></button></div>
-    <div class="week" id="week"></div>
+    <div class="hlg">
+      <div class="lg l1"><span class="ll">Habits</span><span class="lv"><span id="lv1">0</span><small id="lu1">of 0</small></span></div>
+      <div class="lg l2"><span class="ll">Focus</span><span class="lv"><span id="lv2">0</span><small id="lu2">/ 60 min</small></span></div>
+      <div class="lg l3"><span class="ll">Streak</span><span class="lv"><span id="lv3">0</span><small id="lu3">days</small></span></div>
+    </div>
+    <div class="hm"><p class="msg" id="msg" aria-live="polite"></p><button class="pri" id="cta" hidden></button><div class="week" id="week"></div></div>
   </div>
 
   <div class="tiles span" id="glance"></div>
@@ -79,9 +91,10 @@
 
   <div class="card timer">
     <div class="chead" style="margin:0"><div class="ht"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-timer"/></svg></span><h2>Focus timer</h2></div><span class="meta" id="tTot"></span></div>
-    <div class="time" id="time" role="timer">30:00</div>
-    <div class="tbar" aria-hidden="true"><i id="tfill"></i></div>
-    <p class="meta" id="tLabel"></p>
+    <div class="tring">
+      <svg viewBox="0 0 220 220" aria-hidden="true"><circle class="rt t2" cx="110" cy="110" r="96"/><circle class="rp p2" id="tr" cx="110" cy="110" r="96" transform="rotate(-90 110 110)" stroke-dasharray="603.19" stroke-dashoffset="0"/></svg>
+      <div class="tcenter"><div class="time" id="time" role="timer">30:00</div><p class="meta" id="tLabel"></p></div>
+    </div>
     <div class="chips" id="chips"></div>
     <div class="row"><button class="pri" id="tStart">Start</button><button id="tReset">Reset</button><button id="tDone" hidden></button></div>
   </div>
@@ -111,7 +124,7 @@
   <div class="card calc s5">
     <div class="chead"><button id="prev" aria-label="Previous month">‹</button><div class="ht"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg></span><h2 id="monthTitle"></h2></div><button id="next" aria-label="Next month">›</button></div>
     <div class="cal" id="dows"></div><div class="cal" id="cells"></div>
-    <p class="meta" style="margin-top:16px">Shade shows how much you finished, a dot means the streak was kept, and dashed means a rest day. Tap a day to edit it.</p>
+    <p class="meta" style="margin-top:16px">Each ring shows how much you finished that day. A full ring means every habit was done, and a faint outline means a rest day. Tap a day to edit it.</p>
   </div>
   <div class="stack s7">
     <div class="card grow"><h2 data-i="chart">Weekly completion, last 12 weeks</h2><div class="bars" id="wbars"></div></div>
@@ -136,11 +149,16 @@
   <div class="card">
     <h2 data-i="sliders">Preferences</h2>
     <div class="prefs">
+      <label class="goal">Daily focus goal <input type="number" id="pGoal" min="5" max="480" inputmode="numeric"> minutes</label>
       <label class="cl"><input type="checkbox" class="chk sm" id="pSound">Play a sound when a timer ends</label>
       <label class="cl"><input type="checkbox" class="chk sm" id="pKeys">Enable keyboard shortcuts</label>
-      <label class="cl">Theme <select id="pTheme"><option value="">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
       <div class="row"><button id="pTest">Test sound</button><button id="pwaBtn" hidden>Install app</button></div>
     </div>
+  </div>
+  <div class="card span">
+    <h2 data-i="spark">Appearance</h2>
+    <p class="meta" style="margin-bottom:16px">Applies to this device. Dark is pitch black, and light is a softer warm paper.</p>
+    <div class="lk" id="lookS"></div>
   </div>
   <div class="card span">
     <div class="chead"><div class="ht"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span><h2>Habits</h2></div><button class="pri" id="addH">Add habit</button></div>
@@ -170,7 +188,7 @@
 </section>
 </main>
 
-<footer class="foot meta"><div class="wrap">Daily · Version 4.0 · Open source (MIT) · <a href="privacy.html">Privacy</a> · Press <kbd>?</kbd> for help</div></footer>
+<footer class="foot meta"><div class="wrap">Daily · Version 4.1 · Open source (MIT) · <a href="privacy.html">Privacy</a> · Press <kbd>?</kbd> for help</div></footer>
 
 <dialog id="help" aria-labelledby="hTitle"><div class="dlg">
   <div class="chead" style="margin:0"><h2 id="hTitle">Help and shortcuts</h2><button id="hClose">Close</button></div>
@@ -182,12 +200,14 @@
 <dialog id="gate" aria-labelledby="gTitle"><div class="dlg">
   <div class="ht"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-cup"/></svg></span><h2 id="gTitle">Welcome to Daily</h2></div>
   <p class="meta">A private habit and focus tracker. Sign in to keep your habits and history in sync on every device, or start without an account and sign in later.</p>
+  <div><p class="lab">Choose a look</p><div class="lk" id="lookG"></div></div>
   <div class="btnrow"><button class="pri" id="gGoogle">Continue with Google</button><button id="gLocal">Use without an account</button></div>
   <p class="meta">Your data is private to your account. Read the <a href="privacy.html">privacy notes</a>.</p>
 </div></dialog>
 <dialog id="welcome" aria-labelledby="wTitle"><div class="dlg">
   <h2 id="wTitle">What should we call you?</h2>
   <div><label class="lab" for="wName">Your name</label><input type="text" id="wName" maxlength="40" autocomplete="given-name"></div>
+  <div><p class="lab">Appearance</p><div class="lk" id="lookW"></div></div>
   <div><p class="lab">Start with</p><div class="packs" id="packs"></div></div>
   <div class="btnrow"><button class="pri" id="wGo">Get started</button></div>
 </div></dialog>

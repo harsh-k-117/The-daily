@@ -10,11 +10,12 @@ service cloud.firestore {
     match /users/{uid}/data/meta {
       allow read, delete: if isOwner(uid);
       allow create, update: if isOwner(uid)
-        && request.resource.data.keys().hasOnly(['v', 'habits', 'dates', 'reviews', 'tlen', 'sound', 'keys', 'lastBackup', 'epoch', 'name', 'anchor', 'onboarded', '_u'])
+        && request.resource.data.keys().hasOnly(['v', 'habits', 'dates', 'reviews', 'tlen', 'sound', 'keys', 'lastBackup', 'epoch', 'name', 'anchor', 'onboarded', 'focusGoal', '_u'])
         && request.resource.data.habits is list && request.resource.data.habits.size() <= 100
         && request.resource.data.dates is list && request.resource.data.dates.size() <= 200
         && request.resource.data.reviews is map
         && (!('name' in request.resource.data) || (request.resource.data.name is string && request.resource.data.name.size() <= 40))
+        && (!('focusGoal' in request.resource.data) || (request.resource.data.focusGoal is number && request.resource.data.focusGoal >= 5 && request.resource.data.focusGoal <= 480))
         && (!('anchor' in request.resource.data) || (request.resource.data.anchor is string && request.resource.data.anchor.size() <= 80));
     }
 
