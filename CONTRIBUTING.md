@@ -4,7 +4,7 @@ Thanks for helping! This is a small, dependency-free project: plain HTML, CSS an
 
 ## Live
 
-https://github.com/harsh-k-117/The-daily.git
+https://github.com/harsh-k-117/The-daily/
 
 ## Project layout
 
