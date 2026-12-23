@@ -1,0 +1,1084 @@
+{
+ "v": 4,
+ "tlen": 25,
+ "focusGoal": 60,
+ "sound": true,
+ "keys": true,
+ "lastBackup": "2026-12-22",
+ "name": "Alex",
+ "anchor": "After my morning coffee",
+ "onboarded": true,
+ "dates": [
+  {
+   "name": "Final project demo",
+   "date": "2026-12-28"
+  },
+  {
+   "name": "Semester exams begin",
+   "date": "2027-01-10"
+  }
+ ],
+ "reviews": {
+  "2026-12-14": "Mornings work best. Protect the first hour and keep Fridays light."
+ },
+ "habits": [
+  {
+   "id": "practice",
+   "name": "Practice for 25 minutes",
+   "min": "Practice for five minutes",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "core": true,
+   "from": "",
+   "end": ""
+  },
+  {
+   "id": "notes",
+   "name": "Review yesterday\u2019s notes",
+   "min": "Read one page of notes",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "core": false,
+   "from": "",
+   "end": ""
+  },
+  {
+   "id": "move",
+   "name": "Move for 30 minutes",
+   "min": "Walk for five minutes",
+   "days": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "core": false,
+   "from": "",
+   "end": ""
+  },
+  {
+   "id": "deep",
+   "name": "Weekly deep dive",
+   "min": "Outline the topic",
+   "days": [
+    6
+   ],
+   "core": false,
+   "from": "",
+   "end": ""
+  }
+ ],
+ "log": {
+  "2026-09-09": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 5
+  },
+  "2026-09-10": {
+   "done": [],
+   "rest": true
+  },
+  "2026-09-11": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-09-12": {
+   "done": [],
+   "note": "Felt focused after the walk."
+  },
+  "2026-09-13": {
+   "done": [
+    "practice"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-09-14": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 5
+  },
+  "2026-09-15": {
+   "done": [],
+   "energy": 3
+  },
+  "2026-09-16": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   },
+   "energy": 5
+  },
+  "2026-09-17": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "energy": 5
+  },
+  "2026-09-18": {
+   "done": [
+    "practice"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 3
+  },
+  "2026-09-19": {
+   "done": [
+    "move"
+   ],
+   "energy": 4
+  },
+  "2026-09-20": {
+   "done": [],
+   "energy": 3
+  },
+  "2026-09-21": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 5
+  },
+  "2026-09-22": {
+   "done": [
+    "practice"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-09-23": {
+   "done": [
+    "practice",
+    "move"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   }
+  },
+  "2026-09-24": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-09-25": {
+   "done": [
+    "notes"
+   ]
+  },
+  "2026-09-26": {
+   "done": [
+    "practice"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-09-27": {
+   "done": [],
+   "energy": 3,
+   "note": "Felt focused after the walk."
+  },
+  "2026-09-28": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 5
+  },
+  "2026-09-29": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "energy": 4
+  },
+  "2026-09-30": {
+   "done": [
+    "notes",
+    "move"
+   ]
+  },
+  "2026-10-01": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-10-02": {
+   "done": [
+    "notes",
+    "move"
+   ],
+   "energy": 4
+  },
+  "2026-10-03": {
+   "done": [],
+   "rest": true
+  },
+  "2026-10-04": {
+   "done": [],
+   "energy": 3
+  },
+  "2026-10-05": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   },
+   "energy": 5,
+   "note": "Hard start, easy once I began."
+  },
+  "2026-10-06": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "energy": 4
+  },
+  "2026-10-07": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "note": "Good session, no phone."
+  },
+  "2026-10-08": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-10-09": {
+   "done": [],
+   "energy": 3
+  },
+  "2026-10-10": {
+   "done": [
+    "practice",
+    "deep"
+   ],
+   "energy": 5
+  },
+  "2026-10-11": {
+   "done": [
+    "practice"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 4
+  },
+  "2026-10-12": {
+   "done": [
+    "notes",
+    "move"
+   ],
+   "energy": 5
+  },
+  "2026-10-13": {
+   "done": [
+    "practice"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-10-14": {
+   "done": [
+    "practice"
+   ],
+   "energy": 4
+  },
+  "2026-10-15": {
+   "done": [
+    "practice",
+    "notes"
+   ]
+  },
+  "2026-10-16": {
+   "done": [
+    "notes",
+    "move"
+   ],
+   "energy": 4
+  },
+  "2026-10-17": {
+   "done": [
+    "practice",
+    "move",
+    "deep"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 5
+  },
+  "2026-10-18": {
+   "done": [
+    "practice"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   },
+   "energy": 4
+  },
+  "2026-10-19": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   },
+   "energy": 5,
+   "note": "Felt focused after the walk."
+  },
+  "2026-10-20": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   }
+  },
+  "2026-10-21": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 5
+  },
+  "2026-10-22": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "energy": 5
+  },
+  "2026-10-23": {
+   "done": [
+    "move"
+   ],
+   "energy": 4
+  },
+  "2026-10-24": {
+   "done": [
+    "practice",
+    "move"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   },
+   "energy": 5
+  },
+  "2026-10-25": {
+   "done": []
+  },
+  "2026-10-26": {
+   "done": [],
+   "rest": true
+  },
+  "2026-10-27": {
+   "done": [],
+   "energy": 4
+  },
+  "2026-10-28": {
+   "done": [
+    "move"
+   ],
+   "energy": 4
+  },
+  "2026-10-29": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-10-30": {
+   "done": [
+    "move"
+   ]
+  },
+  "2026-10-31": {
+   "done": [
+    "practice",
+    "move",
+    "deep"
+   ],
+   "energy": 5
+  },
+  "2026-11-01": {
+   "done": [
+    "practice"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-11-02": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "energy": 5
+  },
+  "2026-11-03": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 5,
+   "note": "Felt focused after the walk."
+  },
+  "2026-11-04": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 4
+  },
+  "2026-11-05": {
+   "done": [
+    "practice"
+   ],
+   "energy": 3
+  },
+  "2026-11-06": {
+   "done": [
+    "practice"
+   ],
+   "energy": 3
+  },
+  "2026-11-07": {
+   "done": [
+    "practice",
+    "move",
+    "deep"
+   ],
+   "energy": 5,
+   "note": "Finished the graph problems."
+  },
+  "2026-11-08": {
+   "done": [
+    "practice"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 4
+  },
+  "2026-11-09": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 5
+  },
+  "2026-11-10": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "energy": 4
+  },
+  "2026-11-11": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "energy": 5
+  },
+  "2026-11-12": {
+   "done": [
+    "practice"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   }
+  },
+  "2026-11-13": {
+   "done": [
+    "practice",
+    "move"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 5
+  },
+  "2026-11-14": {
+   "done": [
+    "practice",
+    "deep"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   }
+  },
+  "2026-11-15": {
+   "done": [
+    "practice"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   },
+   "energy": 4
+  },
+  "2026-11-16": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 5
+  },
+  "2026-11-17": {
+   "done": [
+    "practice"
+   ],
+   "energy": 3
+  },
+  "2026-11-18": {
+   "done": [],
+   "rest": true
+  },
+  "2026-11-19": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   },
+   "energy": 5
+  },
+  "2026-11-20": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-11-21": {
+   "done": [
+    "practice",
+    "move"
+   ]
+  },
+  "2026-11-22": {
+   "done": [
+    "practice"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   }
+  },
+  "2026-11-23": {
+   "done": [
+    "notes",
+    "move"
+   ]
+  },
+  "2026-11-24": {
+   "done": [],
+   "energy": 3
+  },
+  "2026-11-25": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 5
+  },
+  "2026-11-26": {
+   "done": [
+    "notes"
+   ],
+   "energy": 4
+  },
+  "2026-11-27": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 5
+  },
+  "2026-11-28": {
+   "done": [
+    "move",
+    "deep"
+   ],
+   "energy": 4
+  },
+  "2026-11-29": {
+   "done": [
+    "practice"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 3
+  },
+  "2026-11-30": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 5,
+   "note": "Hard start, easy once I began."
+  },
+  "2026-12-01": {
+   "done": [
+    "practice"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-12-02": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   },
+   "energy": 5
+  },
+  "2026-12-03": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   },
+   "energy": 5,
+   "note": "Tired today, kept it short."
+  },
+  "2026-12-04": {
+   "done": [
+    "practice",
+    "move"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   }
+  },
+  "2026-12-05": {
+   "done": [
+    "practice"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-12-06": {
+   "done": [
+    "practice"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 4
+  },
+  "2026-12-07": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 5
+  },
+  "2026-12-08": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 5
+  },
+  "2026-12-09": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   },
+   "energy": 5
+  },
+  "2026-12-10": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 5
+  },
+  "2026-12-11": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "note": "Felt focused after the walk."
+  },
+  "2026-12-12": {
+   "done": [
+    "practice",
+    "move",
+    "deep"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 5,
+   "note": "Felt focused after the walk."
+  },
+  "2026-12-13": {
+   "done": [
+    "practice"
+   ],
+   "energy": 3
+  },
+  "2026-12-14": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   },
+   "energy": 5,
+   "note": "Felt focused after the walk."
+  },
+  "2026-12-15": {
+   "done": [
+    "practice",
+    "notes"
+   ]
+  },
+  "2026-12-16": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 5
+  },
+  "2026-12-17": {
+   "done": [
+    "practice",
+    "notes"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4,
+   "note": "Finished the graph problems."
+  },
+  "2026-12-18": {
+   "done": [
+    "practice",
+    "notes",
+    "move"
+   ],
+   "focus": 30,
+   "sn": 1,
+   "fb": {
+    "practice": 30
+   }
+  },
+  "2026-12-19": {
+   "done": [
+    "practice",
+    "deep"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-12-20": {
+   "done": [
+    "practice"
+   ],
+   "focus": 25,
+   "sn": 1,
+   "fb": {
+    "practice": 25
+   },
+   "energy": 4
+  },
+  "2026-12-21": {
+   "done": [
+    "practice",
+    "move"
+   ],
+   "focus": 45,
+   "sn": 1,
+   "fb": {
+    "practice": 45
+   },
+   "energy": 5
+  },
+  "2026-12-22": {
+   "done": [
+    "practice"
+   ],
+   "focus": 40,
+   "sn": 2,
+   "fb": {
+    "practice": 40
+   },
+   "energy": 4,
+   "todos": [
+    {
+     "t": "Submit the assignment",
+     "d": false
+    },
+    {
+     "t": "Email the study group",
+     "d": true
+    }
+   ]
+  }
+ }
+}

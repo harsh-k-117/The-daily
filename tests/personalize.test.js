@@ -1,0 +1,41 @@
+/* Tests scripts/personalize.js against a small fixture project, so it works whether or not this repository has been personalized. */
+const fs = require("fs");
+const os = require("os");
+const path = require("path");
+const { spawnSync } = require("child_process");
+const { ok, done } = require("./harness");
+
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "daily-"));
+const w = (f, s) => { fs.mkdirSync(path.dirname(path.join(tmp, f)), { recursive: true }); fs.writeFileSync(path.join(tmp, f), s); };
+const read = (f) => fs.readFileSync(path.join(tmp, f), "utf8");
+fs.mkdirSync(path.join(tmp, "scripts"));
+fs.copyFileSync(path.join(__dirname, "..", "scripts", "personalize.js"), path.join(tmp, "scripts", "personalize.js"));
+w("README.md", "[Live](https://YOUR-USERNAME.github.io/YOUR-REPO/) (c) YOUR NAME\n");
+w("LICENSE", "Copyright (c) 2026 YOUR NAME\n");
+w("CONTRIBUTING.md", "git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git\n");
+w("SECURITY.md", "Report at https://github.com/YOUR-USERNAME/YOUR-REPO/security\n");
+w("CHANGELOG.md", "# Changelog\n\n## 4.0.0\n\n- First release\n");
+w("package.json", JSON.stringify({ name: "x", author: "YOUR NAME", homepage: "https://YOUR-USERNAME.github.io/YOUR-REPO/", repository: { url: "git+https://github.com/YOUR-USERNAME/YOUR-REPO.git" } }, null, 2));
+w("index.html", '<meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO/">\n');
+w("privacy.html", "<p>To ask a question, YOUR-CONTACT.</p>\n");
+w("docs/DEPLOY.md", "Add YOUR-USERNAME.github.io to Authorized domains.\n");
+
+const run = (extra) => spawnSync(process.execPath, [path.join(tmp, "scripts", "personalize.js"), ...extra], { encoding: "utf8" });
+let r = run([]);
+ok(r.status === 2, "refuses to run without arguments");
+r = run(["--user", "bad user!", "--repo", "r", "--name", "A"]);
+ok(r.status === 2, "rejects an invalid username");
+r = run(["--user", "octocat", "--repo", "daily-habits", "--name", "Ada Lovelace", "--contact", "ada@example.com"]);
+ok(r.status === 0 && /changed\./.test(r.stdout), "runs and reports the files it changed");
+const left = ["README.md", "LICENSE", "index.html", "privacy.html", "package.json", "docs/DEPLOY.md", "CONTRIBUTING.md", "SECURITY.md"].filter((f) => /YOUR-USERNAME|YOUR-REPO|YOUR NAME|YOUR-CONTACT/.test(read(f)));
+ok(!left.length, "no placeholders remain" + (left.length ? ": " + left : ""));
+ok(/Copyright \(c\) 2026 Ada Lovelace/.test(read("LICENSE")), "licence carries the name");
+ok(read("index.html").includes('og:url" content="https://octocat.github.io/daily-habits/"'), "social meta tags point at the live site");
+ok(read("privacy.html").includes("ada@example.com"), "privacy page shows the contact");
+const pkg = JSON.parse(read("package.json"));
+ok(pkg.author === "Ada Lovelace" && /octocat\/daily-habits/.test(pkg.repository.url), "package.json metadata is filled in");
+ok(/^## 4\.0\.0 \(\d{4}-\d\d-\d\d\)$/m.test(read("CHANGELOG.md")), "changelog entry gets a date");
+r = run(["--user", "octocat", "--repo", "daily-habits", "--name", "Ada Lovelace"]);
+ok(r.status === 0 && /0 file\(s\) changed/.test(r.stdout), "running it again changes nothing");
+fs.rmSync(tmp, { recursive: true, force: true });
+done("personalize");
